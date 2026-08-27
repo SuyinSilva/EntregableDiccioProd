@@ -1,0 +1,14 @@
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\bin\Debug\net10.0\EntregableDiccioProd.exe
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\bin\Debug\net10.0\EntregableDiccioProd.deps.json
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\bin\Debug\net10.0\EntregableDiccioProd.runtimeconfig.json
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\bin\Debug\net10.0\EntregableDiccioProd.dll
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\bin\Debug\net10.0\EntregableDiccioProd.pdb
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\EntregableDiccioProd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\EntregableDiccioProd.AssemblyInfoInputs.cache
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\EntregableDiccioProd.AssemblyInfo.cs
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\EntregableDiccioProd.csproj.CoreCompileInputs.cache
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\EntregableDiccioProd.dll
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\refint\EntregableDiccioProd.dll
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\EntregableDiccioProd.pdb
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\EntregableDiccioProd.genruntimeconfig.cache
+C:\Users\Suyin\Downloads\Entregables\entregableEstructuraDatos\EntregableDiccioProd\obj\Debug\net10.0\ref\EntregableDiccioProd.dll
